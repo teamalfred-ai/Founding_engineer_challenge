@@ -39,7 +39,7 @@ A structured object (JSON or UI) with the following fields:
 
 ## Timebox
 
-Please aim to spend **2–3 hours** on this. We're not looking for production-ready polish — just enough to showcase how you think, structure things, and work with LLMs.
+Please aim to spend **4–5 hours** on this. We're not looking for production-ready polish — just enough to showcase how you think, structure things, and work with LLMs.
 
 ## Submission
 
